@@ -87,3 +87,29 @@ _  _ ____    _  _ _ ____ ___ ____ _  _ ____ ____
   git push no-mistakes <branch>
 + set +x
   ✓ daemon stopped
+=== log pushed: heartbeat ===
+  System
+  ✓ git             git version 2.56.1
+  ✓ gh              ok
+  ✓ az              ok
+  – origin          not found (optional, needed for Cursor Origin PR/CI)
+  ✓ data directory  /home/runner/.no-mistakes
+  ✓ database        ok
+  – daemon          stopped
+
+  Agents
+  – claude          not found
+  – codex           not found
+  – grok            not found
+  – rovodev         not found
+  ✓ opencode        /usr/local/bin/opencode
+  – pi              not found
+  ✓ copilot         /usr/local/bin/copilot
+  – antigravity     not found
+  – acpx            not found
+  – cursor          not found (cursor-agent, acpx)
+  – devin           not found (devin, acpx)
+  ✗ gate validation  unavailable: load config (parse global config: yaml: unmarshal errors:
+  line 372: mapping key "ci" already defined at line 218)
+
+  some checks failed
