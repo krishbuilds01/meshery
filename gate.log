@@ -78,3 +78,14 @@ _  _ ____    _  _ _ ____ ___ ____ _  _ ____ ____
   – cursor          not found (cursor-agent, acpx)
   – devin           not found (devin, acpx)
   ✓ gate validation  opencode is runnable
+=== log pushed: setup-done ===
+Switched to a new branch 'fix/26712-reset-page-on-page-size'
+branch 'fix/26712-reset-page-on-page-size' set up to track 'fork/fix/26712-reset-page-on-page-size'.
+From https://github.com/meshery/meshery
+ * branch                    master     -> FETCH_HEAD
+5b758d68e6f test(ui): cover page reset when rows per page changes
+33b21bfe3fb fix(ui): reset page when rows per page changes on Designs and Filters
+e6e01f0e858 Merge pull request #26807 from syedryaaan/docs/decorative-icons-a11y
+2f0aceee90a Merge pull request #26809 from syedryaaan/docs/integration-test-status-alt
+2e598c72ae9 [Docs] Run integration-tests-a11y.test.js in docs regression CI
+unsigned=0
