@@ -1,1 +1,109 @@
 === gate runner start Fri Dec 25 03:05:51 UTC 2026 ===
+=== log pushed: start ===
++ curl -fsSL https://raw.githubusercontent.com/kunchenguid/no-mistakes/main/docs/install.sh
++ sh
+Downloading no-mistakes v1.106.1 for linux/amd64...
+no-mistakes v1.106.1 installed to /home/runner/.no-mistakes/bin/no-mistakes
+Command path: /home/runner/.local/bin/no-mistakes -> /home/runner/.no-mistakes/bin/no-mistakes
++ npm install -g @github/copilot
+
+added 3 packages in 3s
++ curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/HEAD/install.sh
++ sh -s -- -b /home/runner/go/bin
++ tail -2
+golangci/golangci-lint info found version: 2.16.0 for v2.16.0/linux/amd64
+golangci/golangci-lint info installed /home/runner/go/bin/golangci-lint
++ set +x
+copilot test failed:
+
+You have exceeded your monthly quota (Request ID: fba8ef14-ece9-407a-a086-df7a1bc6ee9b)
+
+
+
+Changes    +0 -0
+AI Credits 0 (2s)
+Resume     copilot --resume=9e148ff6-87f1-4577-aca8-7be70e85ccdd --allow-all-tools
+
+added 3 packages in 6s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   opencode-ai@1.19.6 (postinstall: node ./postinstall.mjs)
+npm warn install-scripts
+npm warn install-scripts Run `npm install -g --allow-scripts=opencode-ai` to allow these scripts once, or `npm config set allow-scripts=opencode-ai --location=user` to allow them for all global installs.
+1.19.6
+opencode/beam-free
+opencode/big-pickle
+opencode/deepseek-v4.1-flash-free
+opencode/flint-40b-free
+opencode/glm-5.3-flash-free
+opencode/hy4-flash-free
+opencode/iceman-free
+opencode/inkling-2-small-free
+opencode/longcat-2.5-free
+opencode/mimo-v2.6-flash-free
+opencode/nemotron-3.5-lightning-free
+opencode/nemotron-3.5-super-vl-free
+trying model opencode/big-pickle
+opencode model ok: opencode/big-pickle
+[0m
+> build · big-pickle
+[0m
+ok
+AGENT=opencode MODEL=opencode/big-pickle
++ git clone https://github.com/krishbuilds01/meshery.git /tmp/meshery
+Cloning into '/tmp/meshery'...
+Updating files:   9% (7506/81673)Updating files:  10% (8168/81673)Updating files:  11% (8985/81673)Updating files:  12% (9801/81673)Updating files:  12% (9868/81673)Updating files:  13% (10618/81673)Updating files:  14% (11435/81673)Updating files:  15% (12251/81673)Updating files:  15% (12385/81673)Updating files:  16% (13068/81673)Updating files:  17% (13885/81673)Updating files:  18% (14702/81673)Updating files:  19% (15518/81673)Updating files:  20% (16335/81673)Updating files:  21% (17152/81673)Updating files:  22% (17969/81673)Updating files:  23% (18785/81673)Updating files:  23% (18829/81673)Updating files:  24% (19602/81673)Updating files:  25% (20419/81673)Updating files:  26% (21235/81673)Updating files:  27% (22052/81673)Updating files:  27% (22807/81673)Updating files:  28% (22869/81673)Updating files:  29% (23686/81673)Updating files:  30% (24502/81673)Updating files:  30% (25208/81673)Updating files:  31% (25319/81673)Updating files:  31% (25326/81673)Updating files:  32% (26136/81673)Updating files:  33% (26953/81673)Updating files:  33% (27603/81673)Updating files:  34% (27769/81673)Updating files:  35% (28586/81673)Updating files:  36% (29403/81673)Updating files:  37% (30220/81673)Updating files:  38% (31036/81673)Updating files:  38% (31796/81673)Updating files:  39% (31853/81673)Updating files:  40% (32670/81673)Updating files:  40% (33432/81673)Updating files:  41% (33486/81673)Updating files:  42% (34303/81673)Updating files:  43% (35120/81673)Updating files:  43% (35801/81673)Updating files:  44% (35937/81673)Updating files:  45% (36753/81673)Updating files:  46% (37570/81673)Updating files:  47% (38387/81673)Updating files:  48% (39204/81673)Updating files:  48% (39585/81673)Updating files:  49% (40020/81673)Updating files:  50% (40837/81673)Updating files:  51% (41654/81673)Updating files:  51% (41810/81673)Updating files:  52% (42470/81673)Updating files:  53% (43287/81673)Updating files:  54% (44104/81673)Updating files:  54% (44280/81673)Updating files:  55% (44921/81673)Updating files:  55% (45374/81673)Updating files:  56% (45737/81673)Updating files:  57% (46554/81673)Updating files:  58% (47371/81673)Updating files:  58% (47380/81673)Updating files:  59% (48188/81673)Updating files:  60% (49004/81673)Updating files:  61% (49821/81673)Updating files:  62% (50638/81673)Updating files:  63% (51454/81673)Updating files:  64% (52271/81673)Updating files:  65% (53088/81673)Updating files:  66% (53905/81673)Updating files:  66% (54430/81673)Updating files:  67% (54721/81673)Updating files:  67% (55065/81673)Updating files:  68% (55538/81673)Updating files:  68% (55968/81673)Updating files:  69% (56355/81673)Updating files:  70% (57172/81673)Updating files:  70% (57246/81673)Updating files:  71% (57988/81673)Updating files:  71% (58572/81673)Updating files:  72% (58805/81673)Updating files:  73% (59622/81673)Updating files:  73% (59861/81673)Updating files:  74% (60439/81673)Updating files:  74% (61231/81673)Updating files:  75% (61255/81673)Updating files:  76% (62072/81673)Updating files:  77% (62889/81673)Updating files:  77% (63276/81673)Updating files:  78% (63705/81673)Updating files:  78% (63997/81673)Updating files:  79% (64522/81673)Updating files:  79% (64712/81673)Updating files:  79% (65112/81673)Updating files:  80% (65339/81673)Updating files:  80% (66115/81673)Updating files:  81% (66156/81673)Updating files:  82% (66972/81673)Updating files:  82% (67448/81673)Updating files:  83% (67789/81673)Updating files:  84% (68606/81673)Updating files:  84% (68785/81673)Updating files:  85% (69423/81673)Updating files:  86% (70239/81673)Updating files:  86% (70258/81673)Updating files:  87% (71056/81673)Updating files:  87% (71610/81673)Updating files:  88% (71873/81673)Updating files:  89% (72689/81673)Updating files:  90% (73506/81673)Updating files:  90% (74108/81673)Updating files:  91% (74323/81673)Updating files:  92% (75140/81673)Updating files:  93% (75956/81673)Updating files:  94% (76773/81673)Updating files:  94% (77166/81673)Updating files:  95% (77590/81673)Updating files:  96% (78407/81673)Updating files:  96% (78519/81673)Updating files:  97% (79223/81673)Updating files:  98% (80040/81673)Updating files:  98% (80554/81673)Updating files:  99% (80857/81673)Updating files: 100% (81673/81673)Updating files: 100% (81673/81673), done.
++ cd /tmp/meshery
++ git remote rename origin fork
++ git remote add origin https://github.com/meshery/meshery.git
++ git fetch origin master
+From https://github.com/meshery/meshery
+ * branch                    master     -> FETCH_HEAD
+ * [new branch]              master     -> origin/master
++ git fetch fork fix/26712-reset-page-on-page-size
+From github.com:krishbuilds01/meshery
+ * branch                    fix/26712-reset-page-on-page-size -> FETCH_HEAD
++ git checkout -B master origin/master
+Reset branch 'master'
+branch 'master' set up to track 'origin/master'.
+Your branch is ahead of 'fork/master' by 7808 commits.
+  (use "git push" to publish your local commits)
++ no-mistakes init --fork-url https://github.com/krishbuilds01/meshery.git
+_  _ ____    _  _ _ ____ ___ ____ _  _ ____ ____
+|\ | |  |    |\/| | [__   |  |__| |_/  |___ [__ 
+| \| |__|    |  | | ___]  |  |  | | \_ |___ ___]
+
+  ✓ Gate initialized
+
+    repo  /tmp/meshery
+    gate  no-mistakes → /home/runner/.no-mistakes/repos/6f5c68b46325.git
+  remote  https://github.com/meshery/meshery.git
+    fork  https://github.com/krishbuilds01/meshery.git
+   skill  /no-mistakes installed for agents at user level
+    note  vendored skill copy (.claude/skills/no-mistakes/SKILL.md, .agents/skills/no-mistakes/SKILL.md) is no longer needed and can be removed
+
+  Push through the gate with:
+  git push no-mistakes <branch>
++ set +x
+  ✓ daemon stopped
+  System
+  ✓ git             git version 2.56.1
+  ✓ gh              ok
+  ✓ az              ok
+  – origin          not found (optional, needed for Cursor Origin PR/CI)
+  ✓ data directory  /home/runner/.no-mistakes
+  ✓ database        ok
+  – daemon          stopped
+
+  Agents
+  – claude          not found
+  – codex           not found
+  – grok            not found
+  – rovodev         not found
+  ✓ opencode        /usr/local/bin/opencode
+  – pi              not found
+  ✓ copilot         /usr/local/bin/copilot
+  – antigravity     not found
+  – acpx            not found
+  – cursor          not found (cursor-agent, acpx)
+  – devin           not found (devin, acpx)
+  ✓ gate validation  opencode is runnable
