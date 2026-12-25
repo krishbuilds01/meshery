@@ -23,4 +23,4 @@
   next_action:
     code: continue_active_run
     command: no-mistakes axi status
-/dev/root        72G   50G   22G  70% /
+/dev/root        72G   52G   21G  72% /
